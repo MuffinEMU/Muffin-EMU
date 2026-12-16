@@ -1,11 +1,11 @@
 # MuffinEMU community stats
 
-Updated 2026-12-15 by the Community stats workflow. History: [history.jsonl](history.jsonl) and [traffic-daily.csv](traffic-daily.csv).
+Updated 2026-12-16 by the Community stats workflow. History: [history.jsonl](history.jsonl) and [traffic-daily.csv](traffic-daily.csv).
 
 | | |
 |---|---|
-| IPA downloads, all releases | **11258** (+4178 in 7 days) |
-| Stars | 18 (+2 in 7 days) |
+| IPA downloads, all releases | **11626** (+3827 in 7 days) |
+| Stars | 18 (+1 in 7 days) |
 | Forks | 4 (+0 in 7 days) |
 | Watchers | 2 |
 
@@ -13,36 +13,36 @@ Updated 2026-12-15 by the Community stats workflow. History: [history.jsonl](his
 
 | Channel | Downloads |
 |---|---|
-| stable | 8797 |
-| experimental | 1557 |
-| other | 808 |
-| audit | 53 |
-| nightly | 43 |
+| stable | 9071 |
+| experimental | 1617 |
+| other | 838 |
+| audit | 55 |
+| nightly | 45 |
 
 ## Stable releases (newest first)
 
 | Release | Downloads |
 |---|---|
-| v11.8 | 1268 |
-| v11.7 | 159 |
-| v11.6 | 249 |
-| v11.5 | 127 |
-| v11.4 | 75 |
-| v11.3 | 58 |
-| v11.2 | 347 |
-| v11.1 | 59 |
-| v11.0 | 54 |
-| v10.9 | 54 |
-| v10.8 | 49 |
-| v10.7 | 50 |
-| v10.6 | 115 |
-| v10.5 | 115 |
-| v10.4 | 134 |
-| v10.3 | 307 |
-| v10.2 | 85 |
-| v10.1 | 65 |
-| v10.0 | 72 |
-| v9.9 | 56 |
+| v11.8 | 1313 |
+| v11.7 | 161 |
+| v11.6 | 251 |
+| v11.5 | 129 |
+| v11.4 | 77 |
+| v11.3 | 60 |
+| v11.2 | 349 |
+| v11.1 | 61 |
+| v11.0 | 56 |
+| v10.9 | 56 |
+| v10.8 | 51 |
+| v10.7 | 52 |
+| v10.6 | 117 |
+| v10.5 | 117 |
+| v10.4 | 136 |
+| v10.3 | 309 |
+| v10.2 | 87 |
+| v10.1 | 67 |
+| v10.0 | 74 |
+| v9.9 | 60 |
 
 _Traffic (views, clones, referrers) is missing: HTTP 403 (no STATS_TOKEN secret). Add a STATS_TOKEN secret; see the workflow file._
 
