@@ -1,10 +1,10 @@
 # MuffinEMU community stats
 
-Updated 2026-12-28 by the Community stats workflow. History: [history.jsonl](history.jsonl) and [traffic-daily.csv](traffic-daily.csv).
+Updated 2026-12-29 by the Community stats workflow. History: [history.jsonl](history.jsonl) and [traffic-daily.csv](traffic-daily.csv).
 
 | | |
 |---|---|
-| IPA downloads, all releases | **16222** (+2982 in 7 days) |
+| IPA downloads, all releases | **16529** (+3145 in 7 days) |
 | Stars | 19 (+0 in 7 days) |
 | Forks | 4 (+0 in 7 days) |
 | Watchers | 2 |
@@ -13,31 +13,31 @@ Updated 2026-12-28 by the Community stats workflow. History: [history.jsonl](his
 
 | Channel | Downloads |
 |---|---|
-| stable | 12868 |
+| stable | 13172 |
 | experimental | 2101 |
 | other | 1102 |
-| nightly | 78 |
-| audit | 73 |
+| nightly | 80 |
+| audit | 74 |
 
 ## Stable releases (newest first)
 
 | Release | Downloads |
 |---|---|
-| v11.8 | 2161 |
-| v11.7 | 350 |
-| v11.6 | 436 |
-| v11.5 | 307 |
-| v11.4 | 249 |
-| v11.3 | 230 |
-| v11.2 | 520 |
-| v11.1 | 79 |
-| v11.0 | 74 |
-| v10.9 | 72 |
-| v10.8 | 67 |
-| v10.7 | 68 |
-| v10.6 | 133 |
-| v10.5 | 133 |
-| v10.4 | 152 |
+| v11.8 | 2238 |
+| v11.7 | 381 |
+| v11.6 | 467 |
+| v11.5 | 338 |
+| v11.4 | 280 |
+| v11.3 | 261 |
+| v11.2 | 551 |
+| v11.1 | 80 |
+| v11.0 | 75 |
+| v10.9 | 73 |
+| v10.8 | 68 |
+| v10.7 | 69 |
+| v10.6 | 134 |
+| v10.5 | 134 |
+| v10.4 | 153 |
 | v10.3 | 325 |
 | v10.2 | 103 |
 | v10.1 | 83 |
